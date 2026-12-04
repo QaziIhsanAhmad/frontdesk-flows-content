@@ -1,5 +1,5 @@
 {
- "at": "2026-12-03T18:27:11.008928Z",
+ "at": "2026-12-04T23:30:13.865857Z",
  "action": "audit",
  "plan": {
   "product": "Free",
@@ -12,18 +12,6 @@
  },
  "usage_raw": {
   "data": [
-   {
-    "date": "2026-11-04T00:00:00.000+05:00",
-    "operations": 20,
-    "dataTransfer": 132015,
-    "centicredits": 2000
-   },
-   {
-    "date": "2026-11-05T00:00:00.000+05:00",
-    "operations": 20,
-    "dataTransfer": 132249,
-    "centicredits": 2000
-   },
    {
     "date": "2026-11-06T00:00:00.000+05:00",
     "operations": 20,
@@ -152,13 +140,13 @@
    },
    {
     "date": "2026-11-27T00:00:00.000+05:00",
-    "operations": 28,
-    "dataTransfer": 151467,
-    "centicredits": 1600
+    "operations": 0,
+    "dataTransfer": 0,
+    "centicredits": 0
    },
    {
     "date": "2026-11-28T00:00:00.000+05:00",
-    "operations": 28,
+    "operations": 26,
     "dataTransfer": 151760,
     "centicredits": 1600
    },
@@ -191,11 +179,23 @@
     "operations": 30,
     "dataTransfer": 863152,
     "centicredits": 1800
+   },
+   {
+    "date": "2026-12-04T00:00:00.000+05:00",
+    "operations": 34,
+    "dataTransfer": 715434,
+    "centicredits": 2200
+   },
+   {
+    "date": "2026-12-05T00:00:00.000+05:00",
+    "operations": 7,
+    "dataTransfer": 39635,
+    "centicredits": 500
    }
   ]
  },
- "usage_30d_operations": 495,
- "usage_30d_transfer": 4221379,
+ "usage_30d_operations": 466,
+ "usage_30d_transfer": 4560717,
  "teams": {
   "teams": [
    {
@@ -265,14 +265,14 @@
      "name": "Qazi Ehsan",
      "email": "kaziehsan111@gmail.com"
     },
-    "nextExec": "2026-12-03T23:03:39.232Z",
+    "nextExec": "2026-12-05T05:03:39.232Z",
     "created": "2026-10-16T08:21:22.208Z",
     "chainingRole": "none",
     "type": "scenario",
     "isShared": false,
-    "operations": 176,
-    "centicredits": 17600,
-    "transfer": 4221379,
+    "operations": 177,
+    "centicredits": 17700,
+    "transfer": 4659800,
     "usedModules": [
      {
       "moduleName": "ParseJSON",
@@ -727,6 +727,331 @@
     }
    },
    "logs": [
+    {
+     "log": {
+      "imtId": "1796425422155_8537cc1500634806af7548c20e6365e2",
+      "segmentStartedAt": "2026-12-04T23:03:42.171Z",
+      "scenarioName": "FDF Instagram to YouTube Shorts",
+      "replayOfExecutionId": null,
+      "eventType": "EXECUTION_END",
+      "teamId": 3012165,
+      "type": "auto",
+      "scenarioId": 7993259,
+      "instant": false,
+      "duration": 1047,
+      "centicredits": 500,
+      "expiresAt": "2026-12-11T23:03:43.664Z",
+      "operations": 5,
+      "transfer": 39635,
+      "replayOfExecutionName": null,
+      "organizationId": 9158640,
+      "fullDataCapture": {
+       "status": "success"
+      },
+      "id": "8537cc1500634806af7548c20e6365e2",
+      "authorId": null,
+      "replayOfExecutionTimestamp": null,
+      "endedAt": "2026-12-04T23:03:43.664Z",
+      "timestamp": "2026-12-04T23:03:42.155Z",
+      "status": 1,
+      "displayStatus": "SUCCESS",
+      "isReplayable": true,
+      "authorName": null
+     },
+     "detail": {
+      "scenarioLog": {
+       "imtId": "1796425422155_8537cc1500634806af7548c20e6365e2",
+       "@kindId": 7993259,
+       "type": "auto",
+       "id": "8537cc1500634806af7548c20e6365e2",
+       "eventType": "EXECUTION_END",
+       "timestamp": "2026-12-04T23:03:42.155Z",
+       "segmentStartedAt": "2026-12-04T23:03:42.171Z",
+       "instant": false,
+       "authorId": null,
+       "teamId": 3012165,
+       "organizationId": 9158640,
+       "replayOfExecutionId": null,
+       "replayOfExecutionName": null,
+       "replayOfExecutionTimestamp": null,
+       "expiresAt": "2026-12-11T23:03:43.664Z",
+       "@scenarioId": 7993259,
+       "scenarioName": "FDF Instagram to YouTube Shorts",
+       "scenarioId": 7993259,
+       "duration": 1047,
+       "centicredits": 500,
+       "operations": 5,
+       "transfer": 39635,
+       "fullDataCapture": {
+        "status": "success"
+       },
+       "endedAt": "2026-12-04T23:03:43.664Z",
+       "status": 1,
+       "displayStatus": "SUCCESS",
+       "isReplayable": true
+      }
+     }
+    },
+    {
+     "log": {
+      "imtId": "1796403823755_1679c4d9bae34aa0a5ed9e91395a0bef",
+      "segmentStartedAt": "2026-12-04T17:03:43.764Z",
+      "scenarioName": "FDF Instagram to YouTube Shorts",
+      "replayOfExecutionId": null,
+      "eventType": "EXECUTION_END",
+      "teamId": 3012165,
+      "type": "auto",
+      "scenarioId": 7993259,
+      "instant": false,
+      "duration": 3456,
+      "centicredits": 1000,
+      "expiresAt": "2026-12-11T17:03:47.679Z",
+      "operations": 10,
+      "transfer": 600495,
+      "replayOfExecutionName": null,
+      "organizationId": 9158640,
+      "fullDataCapture": {
+       "status": "success"
+      },
+      "id": "1679c4d9bae34aa0a5ed9e91395a0bef",
+      "authorId": null,
+      "replayOfExecutionTimestamp": null,
+      "endedAt": "2026-12-04T17:03:47.679Z",
+      "timestamp": "2026-12-04T17:03:43.755Z",
+      "status": 1,
+      "displayStatus": "SUCCESS",
+      "isReplayable": true,
+      "authorName": null
+     },
+     "detail": {
+      "scenarioLog": {
+       "imtId": "1796403823755_1679c4d9bae34aa0a5ed9e91395a0bef",
+       "@kindId": 7993259,
+       "type": "auto",
+       "id": "1679c4d9bae34aa0a5ed9e91395a0bef",
+       "eventType": "EXECUTION_END",
+       "timestamp": "2026-12-04T17:03:43.755Z",
+       "segmentStartedAt": "2026-12-04T17:03:43.764Z",
+       "instant": false,
+       "authorId": null,
+       "teamId": 3012165,
+       "organizationId": 9158640,
+       "replayOfExecutionId": null,
+       "replayOfExecutionName": null,
+       "replayOfExecutionTimestamp": null,
+       "expiresAt": "2026-12-11T17:03:47.679Z",
+       "@scenarioId": 7993259,
+       "scenarioName": "FDF Instagram to YouTube Shorts",
+       "scenarioId": 7993259,
+       "duration": 3456,
+       "centicredits": 1000,
+       "operations": 10,
+       "transfer": 600495,
+       "fullDataCapture": {
+        "status": "success"
+       },
+       "endedAt": "2026-12-04T17:03:47.679Z",
+       "status": 1,
+       "displayStatus": "SUCCESS",
+       "isReplayable": true
+      }
+     }
+    },
+    {
+     "log": {
+      "imtId": "1796382271187_2f63e46c9d414080bb572f840b48cec1",
+      "segmentStartedAt": "2026-12-04T11:04:31.196Z",
+      "scenarioName": "FDF Instagram to YouTube Shorts",
+      "replayOfExecutionId": null,
+      "eventType": "EXECUTION_END",
+      "teamId": 3012165,
+      "type": "auto",
+      "scenarioId": 7993259,
+      "instant": false,
+      "duration": 1085,
+      "centicredits": 400,
+      "expiresAt": "2026-12-11T11:04:32.518Z",
+      "operations": 4,
+      "transfer": 38325,
+      "replayOfExecutionName": null,
+      "organizationId": 9158640,
+      "fullDataCapture": {
+       "status": "success"
+      },
+      "id": "2f63e46c9d414080bb572f840b48cec1",
+      "authorId": null,
+      "replayOfExecutionTimestamp": null,
+      "endedAt": "2026-12-04T11:04:32.518Z",
+      "timestamp": "2026-12-04T11:04:31.187Z",
+      "status": 1,
+      "displayStatus": "SUCCESS",
+      "isReplayable": true,
+      "authorName": null
+     },
+     "detail": {
+      "scenarioLog": {
+       "imtId": "1796382271187_2f63e46c9d414080bb572f840b48cec1",
+       "@kindId": 7993259,
+       "type": "auto",
+       "id": "2f63e46c9d414080bb572f840b48cec1",
+       "eventType": "EXECUTION_END",
+       "timestamp": "2026-12-04T11:04:31.187Z",
+       "segmentStartedAt": "2026-12-04T11:04:31.196Z",
+       "instant": false,
+       "authorId": null,
+       "teamId": 3012165,
+       "organizationId": 9158640,
+       "replayOfExecutionId": null,
+       "replayOfExecutionName": null,
+       "replayOfExecutionTimestamp": null,
+       "expiresAt": "2026-12-11T11:04:32.518Z",
+       "@scenarioId": 7993259,
+       "scenarioName": "FDF Instagram to YouTube Shorts",
+       "scenarioId": 7993259,
+       "duration": 1085,
+       "centicredits": 400,
+       "operations": 4,
+       "transfer": 38325,
+       "fullDataCapture": {
+        "status": "success"
+       },
+       "endedAt": "2026-12-04T11:04:32.518Z",
+       "status": 1,
+       "displayStatus": "SUCCESS",
+       "isReplayable": true
+      }
+     }
+    },
+    {
+     "log": {
+      "imtId": "1796360621473_78b08da120e844a2932fce3c917a1fa7",
+      "segmentStartedAt": "2026-12-04T05:03:41.489Z",
+      "scenarioName": "FDF Instagram to YouTube Shorts",
+      "replayOfExecutionId": null,
+      "eventType": "EXECUTION_END",
+      "teamId": 3012165,
+      "type": "auto",
+      "scenarioId": 7993259,
+      "instant": false,
+      "duration": 1041,
+      "centicredits": 400,
+      "expiresAt": "2026-12-11T05:03:42.976Z",
+      "operations": 4,
+      "transfer": 38325,
+      "replayOfExecutionName": null,
+      "organizationId": 9158640,
+      "fullDataCapture": {
+       "status": "success"
+      },
+      "id": "78b08da120e844a2932fce3c917a1fa7",
+      "authorId": null,
+      "replayOfExecutionTimestamp": null,
+      "endedAt": "2026-12-04T05:03:42.976Z",
+      "timestamp": "2026-12-04T05:03:41.473Z",
+      "status": 1,
+      "displayStatus": "SUCCESS",
+      "isReplayable": true,
+      "authorName": null
+     },
+     "detail": {
+      "scenarioLog": {
+       "imtId": "1796360621473_78b08da120e844a2932fce3c917a1fa7",
+       "@kindId": 7993259,
+       "type": "auto",
+       "id": "78b08da120e844a2932fce3c917a1fa7",
+       "eventType": "EXECUTION_END",
+       "timestamp": "2026-12-04T05:03:41.473Z",
+       "segmentStartedAt": "2026-12-04T05:03:41.489Z",
+       "instant": false,
+       "authorId": null,
+       "teamId": 3012165,
+       "organizationId": 9158640,
+       "replayOfExecutionId": null,
+       "replayOfExecutionName": null,
+       "replayOfExecutionTimestamp": null,
+       "expiresAt": "2026-12-11T05:03:42.976Z",
+       "@scenarioId": 7993259,
+       "scenarioName": "FDF Instagram to YouTube Shorts",
+       "scenarioId": 7993259,
+       "duration": 1041,
+       "centicredits": 400,
+       "operations": 4,
+       "transfer": 38325,
+       "fullDataCapture": {
+        "status": "success"
+       },
+       "endedAt": "2026-12-04T05:03:42.976Z",
+       "status": 1,
+       "displayStatus": "SUCCESS",
+       "isReplayable": true
+      }
+     }
+    },
+    {
+     "log": {
+      "imtId": "1796339022522_94df8b3d2dc24e4db1413093b8e75038",
+      "segmentStartedAt": "2026-12-03T23:03:42.530Z",
+      "scenarioName": "FDF Instagram to YouTube Shorts",
+      "replayOfExecutionId": null,
+      "eventType": "EXECUTION_END",
+      "teamId": 3012165,
+      "type": "auto",
+      "scenarioId": 7993259,
+      "instant": false,
+      "duration": 1333,
+      "centicredits": 400,
+      "expiresAt": "2026-12-10T23:03:44.293Z",
+      "operations": 4,
+      "transfer": 38289,
+      "replayOfExecutionName": null,
+      "organizationId": 9158640,
+      "fullDataCapture": {
+       "status": "success"
+      },
+      "id": "94df8b3d2dc24e4db1413093b8e75038",
+      "authorId": null,
+      "replayOfExecutionTimestamp": null,
+      "endedAt": "2026-12-03T23:03:44.293Z",
+      "timestamp": "2026-12-03T23:03:42.522Z",
+      "status": 1,
+      "displayStatus": "SUCCESS",
+      "isReplayable": true,
+      "authorName": null
+     },
+     "detail": {
+      "scenarioLog": {
+       "imtId": "1796339022522_94df8b3d2dc24e4db1413093b8e75038",
+       "@kindId": 7993259,
+       "type": "auto",
+       "id": "94df8b3d2dc24e4db1413093b8e75038",
+       "eventType": "EXECUTION_END",
+       "timestamp": "2026-12-03T23:03:42.522Z",
+       "segmentStartedAt": "2026-12-03T23:03:42.530Z",
+       "instant": false,
+       "authorId": null,
+       "teamId": 3012165,
+       "organizationId": 9158640,
+       "replayOfExecutionId": null,
+       "replayOfExecutionName": null,
+       "replayOfExecutionTimestamp": null,
+       "expiresAt": "2026-12-10T23:03:44.293Z",
+       "@scenarioId": 7993259,
+       "scenarioName": "FDF Instagram to YouTube Shorts",
+       "scenarioId": 7993259,
+       "duration": 1333,
+       "centicredits": 400,
+       "operations": 4,
+       "transfer": 38289,
+       "fullDataCapture": {
+        "status": "success"
+       },
+       "endedAt": "2026-12-03T23:03:44.293Z",
+       "status": 1,
+       "displayStatus": "SUCCESS",
+       "isReplayable": true
+      }
+     }
+    },
     {
      "log": {
       "imtId": "1796317447915_b88fcb81adda4d6ab85be9e6de245abd",
@@ -1929,37 +2254,8 @@
       "authorName": null
      },
      "detail": {
-      "scenarioLog": {
-       "imtId": "1795928622246_e0cf9228ba64431988cc286cab1d8f97",
-       "@kindId": 7993259,
-       "type": "auto",
-       "id": "e0cf9228ba64431988cc286cab1d8f97",
-       "eventType": "EXECUTION_END",
-       "timestamp": "2026-11-29T05:03:42.246Z",
-       "segmentStartedAt": "2026-11-29T05:03:42.254Z",
-       "instant": false,
-       "authorId": null,
-       "teamId": 3012165,
-       "organizationId": 9158640,
-       "replayOfExecutionId": null,
-       "replayOfExecutionName": null,
-       "replayOfExecutionTimestamp": null,
-       "expiresAt": "2026-12-06T05:03:43.628Z",
-       "@scenarioId": 7993259,
-       "scenarioName": "FDF Instagram to YouTube Shorts",
-       "scenarioId": 7993259,
-       "duration": 1145,
-       "centicredits": 400,
-       "operations": 4,
-       "transfer": 38117,
-       "fullDataCapture": {
-        "status": "success"
-       },
-       "endedAt": "2026-11-29T05:03:43.628Z",
-       "status": 1,
-       "displayStatus": "SUCCESS",
-       "isReplayable": true
-      }
+      "_error": 429,
+      "_body": "Requests limit for organization exceeded, please try again later."
      }
     },
     {
@@ -1988,302 +2284,6 @@
       "replayOfExecutionTimestamp": null,
       "endedAt": "2026-11-28T23:03:42.712Z",
       "timestamp": "2026-11-28T23:03:41.259Z",
-      "status": 1,
-      "displayStatus": "SUCCESS",
-      "isReplayable": true,
-      "authorName": null
-     },
-     "detail": {
-      "scenarioLog": {
-       "imtId": "1795907021259_d153c111777b42e3a6b1a931910833c8",
-       "@kindId": 7993259,
-       "type": "auto",
-       "id": "d153c111777b42e3a6b1a931910833c8",
-       "eventType": "EXECUTION_END",
-       "timestamp": "2026-11-28T23:03:41.259Z",
-       "segmentStartedAt": "2026-11-28T23:03:41.278Z",
-       "instant": false,
-       "authorId": null,
-       "teamId": 3012165,
-       "organizationId": 9158640,
-       "replayOfExecutionId": null,
-       "replayOfExecutionName": null,
-       "replayOfExecutionTimestamp": null,
-       "expiresAt": "2026-12-05T23:03:42.712Z",
-       "@scenarioId": 7993259,
-       "scenarioName": "FDF Instagram to YouTube Shorts",
-       "scenarioId": 7993259,
-       "duration": 989,
-       "centicredits": 400,
-       "operations": 4,
-       "transfer": 38117,
-       "fullDataCapture": {
-        "status": "success"
-       },
-       "endedAt": "2026-11-28T23:03:42.712Z",
-       "status": 1,
-       "displayStatus": "SUCCESS",
-       "isReplayable": true
-      }
-     }
-    },
-    {
-     "log": {
-      "imtId": "1795885421276_d13382cab460474082ac0db735695226",
-      "segmentStartedAt": "2026-11-28T17:03:41.282Z",
-      "scenarioName": "FDF Instagram to YouTube Shorts",
-      "replayOfExecutionId": null,
-      "eventType": "EXECUTION_END",
-      "teamId": 3012165,
-      "type": "auto",
-      "scenarioId": 7993259,
-      "instant": false,
-      "duration": 1544,
-      "centicredits": 400,
-      "expiresAt": "2026-12-05T17:03:43.258Z",
-      "operations": 4,
-      "transfer": 38117,
-      "replayOfExecutionName": null,
-      "organizationId": 9158640,
-      "fullDataCapture": {
-       "status": "success"
-      },
-      "id": "d13382cab460474082ac0db735695226",
-      "authorId": null,
-      "replayOfExecutionTimestamp": null,
-      "endedAt": "2026-11-28T17:03:43.258Z",
-      "timestamp": "2026-11-28T17:03:41.276Z",
-      "status": 1,
-      "displayStatus": "SUCCESS",
-      "isReplayable": true,
-      "authorName": null
-     },
-     "detail": {
-      "scenarioLog": {
-       "imtId": "1795885421276_d13382cab460474082ac0db735695226",
-       "@kindId": 7993259,
-       "type": "auto",
-       "id": "d13382cab460474082ac0db735695226",
-       "eventType": "EXECUTION_END",
-       "timestamp": "2026-11-28T17:03:41.276Z",
-       "segmentStartedAt": "2026-11-28T17:03:41.282Z",
-       "instant": false,
-       "authorId": null,
-       "teamId": 3012165,
-       "organizationId": 9158640,
-       "replayOfExecutionId": null,
-       "replayOfExecutionName": null,
-       "replayOfExecutionTimestamp": null,
-       "expiresAt": "2026-12-05T17:03:43.258Z",
-       "@scenarioId": 7993259,
-       "scenarioName": "FDF Instagram to YouTube Shorts",
-       "scenarioId": 7993259,
-       "duration": 1544,
-       "centicredits": 400,
-       "operations": 4,
-       "transfer": 38117,
-       "fullDataCapture": {
-        "status": "success"
-       },
-       "endedAt": "2026-11-28T17:03:43.258Z",
-       "status": 1,
-       "displayStatus": "SUCCESS",
-       "isReplayable": true
-      }
-     }
-    },
-    {
-     "log": {
-      "imtId": "1795863822189_07789e4d14244ae3b3ae34f8db36a73d",
-      "segmentStartedAt": "2026-11-28T11:03:42.204Z",
-      "scenarioName": "FDF Instagram to YouTube Shorts",
-      "replayOfExecutionId": null,
-      "eventType": "EXECUTION_END",
-      "teamId": 3012165,
-      "type": "auto",
-      "scenarioId": 7993259,
-      "instant": false,
-      "duration": 1223,
-      "centicredits": 400,
-      "expiresAt": "2026-12-05T11:03:43.689Z",
-      "operations": 4,
-      "transfer": 37881,
-      "replayOfExecutionName": null,
-      "organizationId": 9158640,
-      "fullDataCapture": {
-       "status": "success"
-      },
-      "id": "07789e4d14244ae3b3ae34f8db36a73d",
-      "authorId": null,
-      "replayOfExecutionTimestamp": null,
-      "endedAt": "2026-11-28T11:03:43.689Z",
-      "timestamp": "2026-11-28T11:03:42.189Z",
-      "status": 1,
-      "displayStatus": "SUCCESS",
-      "isReplayable": true,
-      "authorName": null
-     },
-     "detail": {
-      "scenarioLog": {
-       "imtId": "1795863822189_07789e4d14244ae3b3ae34f8db36a73d",
-       "@kindId": 7993259,
-       "type": "auto",
-       "id": "07789e4d14244ae3b3ae34f8db36a73d",
-       "eventType": "EXECUTION_END",
-       "timestamp": "2026-11-28T11:03:42.189Z",
-       "segmentStartedAt": "2026-11-28T11:03:42.204Z",
-       "instant": false,
-       "authorId": null,
-       "teamId": 3012165,
-       "organizationId": 9158640,
-       "replayOfExecutionId": null,
-       "replayOfExecutionName": null,
-       "replayOfExecutionTimestamp": null,
-       "expiresAt": "2026-12-05T11:03:43.689Z",
-       "@scenarioId": 7993259,
-       "scenarioName": "FDF Instagram to YouTube Shorts",
-       "scenarioId": 7993259,
-       "duration": 1223,
-       "centicredits": 400,
-       "operations": 4,
-       "transfer": 37881,
-       "fullDataCapture": {
-        "status": "success"
-       },
-       "endedAt": "2026-11-28T11:03:43.689Z",
-       "status": 1,
-       "displayStatus": "SUCCESS",
-       "isReplayable": true
-      }
-     }
-    },
-    {
-     "log": {
-      "imtId": "1795842221723_fbfad43ac221472ca8b2828ee45f4cb1",
-      "segmentStartedAt": "2026-11-28T05:03:41.740Z",
-      "scenarioName": "FDF Instagram to YouTube Shorts",
-      "replayOfExecutionId": null,
-      "eventType": "EXECUTION_END",
-      "teamId": 3012165,
-      "type": "auto",
-      "scenarioId": 7993259,
-      "instant": false,
-      "duration": 1247,
-      "centicredits": 400,
-      "expiresAt": "2026-12-05T05:03:43.421Z",
-      "operations": 4,
-      "transfer": 37881,
-      "replayOfExecutionName": null,
-      "organizationId": 9158640,
-      "fullDataCapture": {
-       "status": "success"
-      },
-      "id": "fbfad43ac221472ca8b2828ee45f4cb1",
-      "authorId": null,
-      "replayOfExecutionTimestamp": null,
-      "endedAt": "2026-11-28T05:03:43.421Z",
-      "timestamp": "2026-11-28T05:03:41.723Z",
-      "status": 1,
-      "displayStatus": "SUCCESS",
-      "isReplayable": true,
-      "authorName": null
-     },
-     "detail": {
-      "scenarioLog": {
-       "imtId": "1795842221723_fbfad43ac221472ca8b2828ee45f4cb1",
-       "@kindId": 7993259,
-       "type": "auto",
-       "id": "fbfad43ac221472ca8b2828ee45f4cb1",
-       "eventType": "EXECUTION_END",
-       "timestamp": "2026-11-28T05:03:41.723Z",
-       "segmentStartedAt": "2026-11-28T05:03:41.740Z",
-       "instant": false,
-       "authorId": null,
-       "teamId": 3012165,
-       "organizationId": 9158640,
-       "replayOfExecutionId": null,
-       "replayOfExecutionName": null,
-       "replayOfExecutionTimestamp": null,
-       "expiresAt": "2026-12-05T05:03:43.421Z",
-       "@scenarioId": 7993259,
-       "scenarioName": "FDF Instagram to YouTube Shorts",
-       "scenarioId": 7993259,
-       "duration": 1247,
-       "centicredits": 400,
-       "operations": 4,
-       "transfer": 37881,
-       "fullDataCapture": {
-        "status": "success"
-       },
-       "endedAt": "2026-11-28T05:03:43.421Z",
-       "status": 1,
-       "displayStatus": "SUCCESS",
-       "isReplayable": true
-      }
-     }
-    },
-    {
-     "log": {
-      "imtId": "1795820622161_7bcf4a9c0ea340948f3b78ac160e5926",
-      "segmentStartedAt": "2026-11-27T23:03:42.179Z",
-      "scenarioName": "FDF Instagram to YouTube Shorts",
-      "replayOfExecutionId": null,
-      "eventType": "EXECUTION_END",
-      "teamId": 3012165,
-      "type": "auto",
-      "scenarioId": 7993259,
-      "instant": false,
-      "duration": 1248,
-      "centicredits": 400,
-      "expiresAt": "2026-12-04T23:03:43.681Z",
-      "operations": 4,
-      "transfer": 37881,
-      "replayOfExecutionName": null,
-      "organizationId": 9158640,
-      "fullDataCapture": {
-       "status": "success"
-      },
-      "id": "7bcf4a9c0ea340948f3b78ac160e5926",
-      "authorId": null,
-      "replayOfExecutionTimestamp": null,
-      "endedAt": "2026-11-27T23:03:43.681Z",
-      "timestamp": "2026-11-27T23:03:42.161Z",
-      "status": 1,
-      "displayStatus": "SUCCESS",
-      "isReplayable": true,
-      "authorName": null
-     },
-     "detail": {
-      "_error": 429,
-      "_body": "Requests limit for organization exceeded, please try again later."
-     }
-    },
-    {
-     "log": {
-      "imtId": "1795799022922_8d95b6074376445bab2043a84ed3077d",
-      "segmentStartedAt": "2026-11-27T17:03:42.943Z",
-      "scenarioName": "FDF Instagram to YouTube Shorts",
-      "replayOfExecutionId": null,
-      "eventType": "EXECUTION_END",
-      "teamId": 3012165,
-      "type": "auto",
-      "scenarioId": 7993259,
-      "instant": false,
-      "duration": 848,
-      "centicredits": 400,
-      "expiresAt": "2026-12-04T17:03:44.039Z",
-      "operations": 4,
-      "transfer": 37881,
-      "replayOfExecutionName": null,
-      "organizationId": 9158640,
-      "fullDataCapture": {
-       "status": "success"
-      },
-      "id": "8d95b6074376445bab2043a84ed3077d",
-      "authorId": null,
-      "replayOfExecutionTimestamp": null,
-      "endedAt": "2026-11-27T17:03:44.039Z",
-      "timestamp": "2026-11-27T17:03:42.922Z",
       "status": 1,
       "displayStatus": "SUCCESS",
       "isReplayable": true,
@@ -2337,13 +2337,13 @@
      "name": "Qazi Ehsan",
      "email": "kaziehsan111@gmail.com"
     },
-    "nextExec": "2026-12-03T19:58:30.976Z",
+    "nextExec": "2026-12-04T23:58:30.976Z",
     "created": "2026-10-01T12:55:06.664Z",
     "chainingRole": "none",
     "type": "scenario",
     "isShared": false,
-    "operations": 319,
-    "centicredits": 23500,
+    "operations": 305,
+    "centicredits": 22100,
     "transfer": 0,
     "usedModules": [
      {
