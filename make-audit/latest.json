@@ -1,5 +1,5 @@
 {
- "at": "2026-12-23T21:31:11.051951Z",
+ "at": "2026-12-24T21:28:27.451065Z",
  "action": "audit",
  "plan": {
   "product": "Free",
@@ -13,14 +13,8 @@
  "usage_raw": {
   "data": [
    {
-    "date": "2026-12-17T00:00:00.000+05:00",
-    "operations": 67,
-    "dataTransfer": 206654,
-    "centicredits": 5600
-   },
-   {
     "date": "2026-12-18T00:00:00.000+05:00",
-    "operations": 73,
+    "operations": 72,
     "dataTransfer": 1118490,
     "centicredits": 6100
    },
@@ -56,8 +50,8 @@
    }
   ]
  },
- "usage_30d_operations": 504,
- "usage_30d_transfer": 4784129,
+ "usage_30d_operations": 436,
+ "usage_30d_transfer": 4577475,
  "teams": {
   "teams": [
    {
@@ -132,9 +126,9 @@
     "chainingRole": "none",
     "type": "scenario",
     "isShared": false,
-    "operations": 422,
-    "centicredits": 42200,
-    "transfer": 4784129,
+    "operations": 366,
+    "centicredits": 36600,
+    "transfer": 4577475,
     "usedModules": [
      {
       "moduleName": "ParseJSON",
@@ -2122,8 +2116,7 @@
     },
     {
      "log": {
-      "imtId": "1797527054091_7151cf796e364c1688ee598620c6759d",
-      "segmentStartedAt": "2026-12-17T17:04:14.100Z",
+      "imtId": "1795410223669_a9e86dfa2d81431ea0f963d8b10b8b13",
       "scenarioName": "FDF Instagram to YouTube Shorts",
       "replayOfExecutionId": null,
       "eventType": "EXECUTION_END",
@@ -2131,24 +2124,20 @@
       "type": "auto",
       "scenarioId": 7993259,
       "instant": false,
-      "duration": 2155,
-      "centicredits": 1400,
-      "expiresAt": "2026-12-24T17:04:16.520Z",
-      "operations": 14,
-      "transfer": 51662,
+      "duration": 1046,
+      "centicredits": 300,
+      "operations": 3,
+      "transfer": 35524,
       "replayOfExecutionName": null,
       "organizationId": 9158640,
-      "fullDataCapture": {
-       "status": "success"
-      },
-      "id": "7151cf796e364c1688ee598620c6759d",
+      "id": "a9e86dfa2d81431ea0f963d8b10b8b13",
       "authorId": null,
       "replayOfExecutionTimestamp": null,
-      "endedAt": "2026-12-17T17:04:16.520Z",
-      "timestamp": "2026-12-17T17:04:14.091Z",
+      "endedAt": "2026-11-23T05:03:45.118Z",
+      "timestamp": "2026-11-23T05:03:43.669Z",
       "status": 1,
       "displayStatus": "SUCCESS",
-      "isReplayable": true,
+      "isReplayable": false,
       "authorName": null
      },
      "detail": {
@@ -2204,7 +2193,7 @@
     "chainingRole": "none",
     "type": "scenario",
     "isShared": false,
-    "operations": 82,
+    "operations": 70,
     "centicredits": 0,
     "transfer": 0,
     "usedModules": [
